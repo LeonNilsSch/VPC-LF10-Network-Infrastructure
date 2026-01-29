@@ -1,0 +1,8 @@
+# Terraform lokale Dateien
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# AWS Credentials (falls du sie lokal in Files hättest)
+.aws/
